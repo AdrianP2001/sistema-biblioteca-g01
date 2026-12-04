@@ -1,0 +1,284 @@
+/* Estilos generales del Sistema de Biblioteca G01 */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f3;
+    color: #333;
+    margin: 0;
+    padding: 20px;
+}
+
+a {
+    color: #1b4332;
+}
+
+/* Encabezado */
+.encabezado {
+    background-color: #1b4332;
+    color: white;
+    padding: 15px 30px;
+    border-radius: 8px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.encabezado h1 {
+    margin: 0;
+    font-size: 22px;
+}
+
+.encabezado p {
+    margin: 0;
+    font-size: 14px;
+}
+
+/* Menú de navegación */
+nav {
+    background-color: #2d6a4f;
+    margin-top: 15px;
+    border-radius: 8px;
+}
+
+nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+nav a {
+    display: block;
+    color: white;
+    text-decoration: none;
+    padding: 12px 16px;
+    font-weight: bold;
+    font-size: 14px;
+    transition: background-color 0.3s;
+}
+
+nav a:hover {
+    background-color: #1b4332;
+}
+
+/* Contenedor principal */
+.contenedor {
+    width: 90%;
+    max-width: 1000px;
+    margin: 20px auto;
+    background-color: white;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px lightgray;
+    box-sizing: border-box;
+}
+
+.titulo-pagina {
+    color: #1b4332;
+    margin-top: 0;
+    border-bottom: 2px solid #2d6a4f;
+    padding-bottom: 10px;
+}
+
+.barra-acciones {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+.barra-acciones input {
+    width: 300px;
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-sizing: border-box;
+}
+
+/* Tablas */
+.tabla {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 20px;
+}
+
+.tabla th {
+    background-color: #1b4332;
+    color: white;
+    padding: 10px;
+    text-align: left;
+    font-size: 14px;
+    border: 1px solid #1b4332;
+}
+
+.tabla td {
+    padding: 10px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+}
+
+.tabla tr:nth-child(even) {
+    background-color: #f2f2f2;
+}
+
+.tabla tr:hover td {
+    background-color: #e9f2ec;
+}
+
+/* Formularios */
+.formulario {
+    max-width: 500px;
+    margin: 20px auto;
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    box-sizing: border-box;
+    background-color: white;
+}
+
+.formulario label {
+    display: block;
+    font-weight: bold;
+    margin-top: 12px;
+    margin-bottom: 5px;
+    font-size: 14px;
+}
+
+.formulario input,
+.formulario select,
+.formulario textarea {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 14px;
+    box-sizing: border-box;
+}
+
+.formulario .acciones {
+    margin-top: 18px;
+}
+
+/* Mensajes y confirmaciones */
+.confirmacion {
+    border-left: 5px solid #c0392b;
+    background-color: #f8d7da;
+    color: #842029;
+    padding: 15px;
+    border-radius: 5px;
+    margin-bottom: 15px;
+}
+
+.aviso {
+    background-color: #e9f2ec;
+    border-left: 4px solid #2d6a4f;
+    padding: 12px 15px;
+    margin-bottom: 15px;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+/* Botones */
+.btn {
+    display: inline-block;
+    padding: 8px 14px;
+    border: none;
+    border-radius: 5px;
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.btn-crear {
+    background-color: #40916c;
+}
+
+.btn-crear:hover {
+    background-color: #2d6a4f;
+}
+
+.btn-editar {
+    background-color: #ec970f;
+}
+
+.btn-editar:hover {
+    background-color: #b9770e;
+}
+
+.btn-eliminar {
+    background-color: #c0392b;
+}
+
+.btn-eliminar:hover {
+    background-color: #922b21;
+}
+
+.btn-volver {
+    background-color: #5d6d7e;
+}
+
+.btn-volver:hover {
+    background-color: #34495e;
+}
+
+/* Estados */
+.estado {
+    font-weight: bold;
+    font-size: 13px;
+}
+
+.estado-activo {
+    color: #2e7d32;
+}
+
+.estado-pendiente {
+    color: #b9770e;
+}
+
+.estado-inactivo {
+    color: #c0392b;
+}
+
+/* Tarjetas */
+.tarjetas {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    justify-content: center;
+}
+
+.tarjeta {
+    width: 280px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    padding: 15px;
+    background-color: #fafafa;
+    box-sizing: border-box;
+}
+
+.tarjeta h3 {
+    margin-top: 0;
+    color: #1b4332;
+}
+
+.tarjeta p {
+    font-size: 14px;
+}
+
+/* Pie de página */
+footer {
+    text-align: center;
+    padding: 15px;
+    font-size: 13px;
+    color: #666;
+}
