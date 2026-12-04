@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Biblioteca G01 - Editar reserva</title>
+    <link rel="stylesheet" href="../css/estilos.css">
+    <link rel="stylesheet" href="../css/catalogo.css">
+</head>
+
+<body>
+
+    <header class="encabezado">
+        <div>
+            <h1>Sistema de Biblioteca</h1>
+            <p>Catálogo OPAC y Reservas</p>
+        </div>
+        <p>Usuario: Administrador</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="../panel.html">Panel</a></li>
+            <li><a href="../usuarios/listar.html">Usuarios</a></li>
+            <li><a href="../libros/listar.html">Libros</a></li>
+            <li><a href="../catalogo/buscar.html">Catálogo</a></li>
+            <li><a href="../reservas/listar.html">Reservas</a></li>
+            <li><a href="../prestamos/listar.html">Préstamos</a></li>
+            <li><a href="../devoluciones/listar.html">Devoluciones</a></li>
+            <li><a href="../reportes/panel.html">Reportes</a></li>
+            <li><a href="../index.html">Cerrar sesión</a></li>
+        </ul>
+    </nav>
+
+    <main class="contenedor">
+        <h2 class="titulo-pagina">Editar reserva</h2>
+
+        <form class="formulario" action="listar.html" method="get">
+            <label for="codigo">Código de reserva:</label>
+            <input type="text" id="codigo" name="codigo" value="RES-001" readonly>
+
+            <label for="libro">Libro:</label>
+            <select id="libro" name="libro" required>
+                <option value="clean-code" selected>Clean Code - Robert C. Martin</option>
+                <option value="bases-datos">Fundamentos de Bases de Datos - Silberschatz</option>
+                <option value="redes">Redes de Computadoras - Tanenbaum</option>
+            </select>
+
+            <label for="ejemplar">Ejemplar físico:</label>
+            <select id="ejemplar" name="ejemplar" required>
+                <option value="EJ-0101" selected>EJ-0101 (Pasillo A - Estante 2)</option>
+                <option value="EJ-0102">EJ-0102 (Pasillo A - Estante 2)</option>
+            </select>
+
+            <label for="fecha_reserva">Fecha de reserva:</label>
+            <input type="date" id="fecha_reserva" name="fecha_reserva" value="2026-12-03" required>
+
+            <label for="fecha_limite">Fecha límite de retiro:</label>
+            <input type="date" id="fecha_limite" name="fecha_limite" value="2026-12-06" required>
+
+            <label for="estado">Estado:</label>
+            <select id="estado" name="estado">
+                <option value="vigente" selected>Vigente</option>
+                <option value="por-vencer">Por vencer</option>
+                <option value="vencida">Vencida</option>
+                <option value="cancelada">Cancelada</option>
+            </select>
+
+            <label for="observaciones">Observaciones:</label>
+            <textarea id="observaciones" name="observaciones" rows="3">Retiro programado en la jornada de la tarde.</textarea>
+
+            <div class="acciones">
+                <button type="submit" class="btn btn-editar">Guardar cambios</button>
+                <a href="listar.html" class="btn btn-volver">Cancelar</a>
+            </div>
+        </form>
+    </main>
+
+    <footer>
+        Sistema de Biblioteca G01 - Universidad de Guayaquil
+    </footer>
+
+</body>
+
+</html>

@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Biblioteca G01 - Mis reservas</title>
+    <link rel="stylesheet" href="../css/estilos.css">
+    <link rel="stylesheet" href="../css/catalogo.css">
+</head>
+
+<body>
+
+    <header class="encabezado">
+        <div>
+            <h1>Sistema de Biblioteca</h1>
+            <p>Catálogo OPAC y Reservas</p>
+        </div>
+        <p>Usuario: Administrador</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="../panel.html">Panel</a></li>
+            <li><a href="../usuarios/listar.html">Usuarios</a></li>
+            <li><a href="../libros/listar.html">Libros</a></li>
+            <li><a href="../catalogo/buscar.html">Catálogo</a></li>
+            <li><a href="../reservas/listar.html">Reservas</a></li>
+            <li><a href="../prestamos/listar.html">Préstamos</a></li>
+            <li><a href="../devoluciones/listar.html">Devoluciones</a></li>
+            <li><a href="../reportes/panel.html">Reportes</a></li>
+            <li><a href="../index.html">Cerrar sesión</a></li>
+        </ul>
+    </nav>
+
+    <main class="contenedor">
+        <h2 class="titulo-pagina">Mis reservas</h2>
+
+        <div class="aviso-cupo">
+            Cupo de reservas activas: 2 de 3 permitidas. Las reservas no retiradas en la fecha límite se cancelan automáticamente.
+        </div>
+
+        <div class="barra-acciones">
+            <input type="text" placeholder="Buscar reserva por código o libro...">
+            <div>
+                <a href="crear.html" class="btn btn-crear">Nueva reserva</a>
+                <a href="../catalogo/buscar.html" class="btn btn-volver">Ver catálogo</a>
+            </div>
+        </div>
+
+        <table class="tabla">
+            <tr>
+                <th>Código</th>
+                <th>Libro</th>
+                <th>Ejemplar</th>
+                <th>Fecha de reserva</th>
+                <th>Fecha límite</th>
+                <th>Estado</th>
+                <th>Acciones</th>
+            </tr>
+            <tr>
+                <td>RES-001</td>
+                <td><a href="../catalogo/ficha.html">Clean Code</a></td>
+                <td>EJ-0101</td>
+                <td>2026-12-03</td>
+                <td>2026-12-06</td>
+                <td><span class="estado estado-activo">Vigente</span></td>
+                <td>
+                    <a href="editar.html" class="btn btn-editar">Editar</a>
+                    <a href="eliminar.html" class="btn btn-eliminar">Cancelar</a>
+                </td>
+            </tr>
+            <tr>
+                <td>RES-002</td>
+                <td><a href="../catalogo/ficha.html">Fundamentos de Bases de Datos</a></td>
+                <td>EJ-0204</td>
+                <td>2026-12-02</td>
+                <td>2026-12-04</td>
+                <td><span class="estado estado-pendiente">Por vencer</span></td>
+                <td>
+                    <a href="editar.html" class="btn btn-editar">Editar</a>
+                    <a href="eliminar.html" class="btn btn-eliminar">Cancelar</a>
+                </td>
+            </tr>
+            <tr>
+                <td>RES-003</td>
+                <td><a href="../catalogo/ficha.html">Redes de Computadoras</a></td>
+                <td>EJ-0402</td>
+                <td>2026-11-25</td>
+                <td>2026-11-28</td>
+                <td><span class="estado estado-inactivo">Vencida</span></td>
+                <td>
+                    <a href="../catalogo/ficha.html" class="btn btn-volver">Ver libro</a>
+                </td>
+            </tr>
+            <tr>
+                <td>RES-004</td>
+                <td><a href="../catalogo/ficha.html">Ingeniería del Software</a></td>
+                <td>EJ-0301</td>
+                <td>2026-11-20</td>
+                <td>2026-11-23</td>
+                <td><span class="estado estado-inactivo">Cancelada</span></td>
+                <td>
+                    <a href="../catalogo/ficha.html" class="btn btn-volver">Ver libro</a>
+                </td>
+            </tr>
+        </table>
+    </main>
+
+    <footer>
+        Sistema de Biblioteca G01 - Universidad de Guayaquil
+    </footer>
+
+</body>
+
+</html>

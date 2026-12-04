@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Biblioteca G01 - Catálogo de libros</title>
+    <link rel="stylesheet" href="../css/estilos.css">
+    <link rel="stylesheet" href="../css/catalogo.css">
+</head>
+
+<body>
+
+    <header class="encabezado">
+        <div>
+            <h1>Sistema de Biblioteca</h1>
+            <p>Catálogo OPAC y Reservas</p>
+        </div>
+        <p>Usuario: Administrador</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="../panel.html">Panel</a></li>
+            <li><a href="../usuarios/listar.html">Usuarios</a></li>
+            <li><a href="../libros/listar.html">Libros</a></li>
+            <li><a href="../catalogo/buscar.html">Catálogo</a></li>
+            <li><a href="../reservas/listar.html">Reservas</a></li>
+            <li><a href="../prestamos/listar.html">Préstamos</a></li>
+            <li><a href="../devoluciones/listar.html">Devoluciones</a></li>
+            <li><a href="../reportes/panel.html">Reportes</a></li>
+            <li><a href="../index.html">Cerrar sesión</a></li>
+        </ul>
+    </nav>
+
+    <main class="contenedor">
+        <h2 class="titulo-pagina">Catálogo de libros</h2>
+
+        <form class="filtros-catalogo" action="buscar.html" method="get">
+            <div class="fila-filtros">
+                <div class="campo-filtro">
+                    <label for="busqueda">Título, autor o ISBN:</label>
+                    <input type="text" id="busqueda" name="busqueda" placeholder="Ej. Clean Code o 978-0132350884">
+                </div>
+
+                <div class="campo-filtro">
+                    <label for="categoria">Categoría:</label>
+                    <select id="categoria" name="categoria">
+                        <option value="">Todas</option>
+                        <option value="programacion">Programación</option>
+                        <option value="bases-de-datos">Bases de Datos</option>
+                        <option value="ingenieria-software">Ingeniería de Software</option>
+                        <option value="redes">Redes</option>
+                    </select>
+                </div>
+
+                <div class="campo-filtro">
+                    <label for="anio">Año:</label>
+                    <input type="number" id="anio" name="anio" min="1950" max="2026" placeholder="Ej. 2008">
+                </div>
+
+                <div class="campo-filtro">
+                    <label for="disponibilidad">Disponibilidad:</label>
+                    <select id="disponibilidad" name="disponibilidad">
+                        <option value="">Todos</option>
+                        <option value="disponible">Solo disponibles</option>
+                        <option value="prestamo">En préstamo</option>
+                    </select>
+                </div>
+
+                <div class="acciones-filtro">
+                    <button type="submit" class="btn btn-crear">Buscar</button>
+                    <button type="reset" class="btn btn-volver">Limpiar</button>
+                </div>
+            </div>
+        </form>
+
+        <p class="resumen-resultados">Mostrando 4 libros del catálogo bibliográfico.</p>
+
+        <div class="galeria-libros">
+            <div class="tarjeta-libro">
+                <h3>Clean Code</h3>
+                <div class="datos-libro">
+                    <p><strong>Autor:</strong> Robert C. Martin</p>
+                    <p><strong>ISBN:</strong> 978-0132350884</p>
+                    <p><strong>Categoría:</strong> Programación</p>
+                    <p><strong>Año:</strong> 2008</p>
+                    <p><strong>Ubicación:</strong> Pasillo A - Estante 2</p>
+                    <p><span class="estado estado-activo">Disponible (3 ejemplares)</span></p>
+                </div>
+                <div class="acciones-libro">
+                    <a href="ficha.html" class="btn btn-editar">Ver ficha</a>
+                    <a href="../reservas/crear.html" class="btn btn-crear">Reservar</a>
+                </div>
+            </div>
+
+            <div class="tarjeta-libro">
+                <h3>Fundamentos de Bases de Datos</h3>
+                <div class="datos-libro">
+                    <p><strong>Autor:</strong> Abraham Silberschatz</p>
+                    <p><strong>ISBN:</strong> 978-8448190330</p>
+                    <p><strong>Categoría:</strong> Bases de Datos</p>
+                    <p><strong>Año:</strong> 2014</p>
+                    <p><strong>Ubicación:</strong> Pasillo B - Estante 1</p>
+                    <p><span class="estado estado-activo">Disponible (2 ejemplares)</span></p>
+                </div>
+                <div class="acciones-libro">
+                    <a href="ficha.html" class="btn btn-editar">Ver ficha</a>
+                    <a href="../reservas/crear.html" class="btn btn-crear">Reservar</a>
+                </div>
+            </div>
+
+            <div class="tarjeta-libro">
+                <h3>Ingeniería del Software</h3>
+                <div class="datos-libro">
+                    <p><strong>Autor:</strong> Ian Sommerville</p>
+                    <p><strong>ISBN:</strong> 978-6073206037</p>
+                    <p><strong>Categoría:</strong> Ingeniería de Software</p>
+                    <p><strong>Año:</strong> 2011</p>
+                    <p><strong>Ubicación:</strong> Pasillo A - Estante 4</p>
+                    <p><span class="estado estado-inactivo">En préstamo (0 disponibles)</span></p>
+                </div>
+                <div class="acciones-libro">
+                    <a href="ficha.html" class="btn btn-editar">Ver ficha</a>
+                </div>
+            </div>
+
+            <div class="tarjeta-libro">
+                <h3>Redes de Computadoras</h3>
+                <div class="datos-libro">
+                    <p><strong>Autor:</strong> Andrew S. Tanenbaum</p>
+                    <p><strong>ISBN:</strong> 978-6073208178</p>
+                    <p><strong>Categoría:</strong> Redes</p>
+                    <p><strong>Año:</strong> 2012</p>
+                    <p><strong>Ubicación:</strong> Pasillo C - Estante 3</p>
+                    <p><span class="estado estado-activo">Disponible (1 ejemplar)</span></p>
+                </div>
+                <div class="acciones-libro">
+                    <a href="ficha.html" class="btn btn-editar">Ver ficha</a>
+                    <a href="../reservas/crear.html" class="btn btn-crear">Reservar</a>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        Sistema de Biblioteca G01 - Universidad de Guayaquil
+    </footer>
+
+</body>
+
+</html>

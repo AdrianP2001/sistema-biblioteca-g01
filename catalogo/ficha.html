@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Biblioteca G01 - Ficha del libro</title>
+    <link rel="stylesheet" href="../css/estilos.css">
+    <link rel="stylesheet" href="../css/catalogo.css">
+</head>
+
+<body>
+
+    <header class="encabezado">
+        <div>
+            <h1>Sistema de Biblioteca</h1>
+            <p>Catálogo OPAC y Reservas</p>
+        </div>
+        <p>Usuario: Administrador</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="../panel.html">Panel</a></li>
+            <li><a href="../usuarios/listar.html">Usuarios</a></li>
+            <li><a href="../libros/listar.html">Libros</a></li>
+            <li><a href="../catalogo/buscar.html">Catálogo</a></li>
+            <li><a href="../reservas/listar.html">Reservas</a></li>
+            <li><a href="../prestamos/listar.html">Préstamos</a></li>
+            <li><a href="../devoluciones/listar.html">Devoluciones</a></li>
+            <li><a href="../reportes/panel.html">Reportes</a></li>
+            <li><a href="../index.html">Cerrar sesión</a></li>
+        </ul>
+    </nav>
+
+    <main class="contenedor">
+        <h2 class="titulo-pagina">Ficha bibliográfica</h2>
+
+        <div class="ficha-libro">
+            <h3>Clean Code</h3>
+            <p><strong>Autor:</strong> Robert C. Martin</p>
+            <p><strong>Editorial:</strong> Prentice Hall</p>
+            <p><strong>ISBN:</strong> 978-0132350884</p>
+            <p><strong>Año de publicación:</strong> 2008</p>
+            <p><strong>Categoría:</strong> Programación</p>
+            <p><strong>Páginas:</strong> 464</p>
+            <p><strong>Sinopsis:</strong> Guía práctica con principios, patrones y buenas prácticas para escribir código legible, limpio y fácil de mantener en proyectos de software.</p>
+
+            <div class="acciones-libro">
+                <a href="../reservas/crear.html" class="btn btn-crear">Reservar libro</a>
+                <a href="buscar.html" class="btn btn-volver">Volver al catálogo</a>
+            </div>
+        </div>
+
+        <h3>Disponibilidad de ejemplares</h3>
+        <table class="tabla">
+            <tr>
+                <th>Código de ejemplar</th>
+                <th>Ubicación</th>
+                <th>Estado físico</th>
+                <th>Disponibilidad</th>
+            </tr>
+            <tr>
+                <td>EJ-0101</td>
+                <td>Pasillo A - Estante 2</td>
+                <td>Bueno</td>
+                <td><span class="estado estado-activo">Disponible</span></td>
+            </tr>
+            <tr>
+                <td>EJ-0102</td>
+                <td>Pasillo A - Estante 2</td>
+                <td>Bueno</td>
+                <td><span class="estado estado-activo">Disponible</span></td>
+            </tr>
+            <tr>
+                <td>EJ-0103</td>
+                <td>Pasillo A - Estante 2</td>
+                <td>Bueno</td>
+                <td><span class="estado estado-inactivo">Prestado</span></td>
+            </tr>
+        </table>
+
+        <h3>Reseñas de lectores</h3>
+        <div class="lista-resenas">
+            <div class="resena">
+                <p><strong>María López</strong> - Calificación: 5 / 5</p>
+                <p>Muy claro para aprender a organizar funciones y nombres de variables desde cero.</p>
+            </div>
+            <div class="resena">
+                <p><strong>Carlos Vera</strong> - Calificación: 4 / 5</p>
+                <p>Buenos ejemplos prácticos para mejorar la calidad del código en clase.</p>
+            </div>
+        </div>
+
+        <h3>Agregar una reseña</h3>
+        <form class="formulario" action="ficha.html" method="get">
+            <label for="calificacion">Calificación:</label>
+            <select id="calificacion" name="calificacion" required>
+                <option value="">Seleccione una calificación</option>
+                <option value="5">5 - Excelente</option>
+                <option value="4">4 - Muy bueno</option>
+                <option value="3">3 - Bueno</option>
+                <option value="2">2 - Regular</option>
+                <option value="1">1 - Deficiente</option>
+            </select>
+
+            <label for="comentario">Comentario:</label>
+            <textarea id="comentario" name="comentario" rows="3" placeholder="Escriba su opinión sobre este libro" required></textarea>
+
+            <div class="acciones">
+                <button type="submit" class="btn btn-crear">Publicar reseña</button>
+            </div>
+        </form>
+    </main>
+
+    <footer>
+        Sistema de Biblioteca G01 - Universidad de Guayaquil
+    </footer>
+
+</body>
+
+</html>
