@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Biblioteca G01 - Iniciar sesión</title>
+    <link rel="stylesheet" href="css/estilos.css">
+    <link rel="stylesheet" href="css/usuarios.css">
+</head>
+
+<body>
+
+    <header class="encabezado">
+        <div>
+            <h1>Sistema de Biblioteca</h1>
+            <p>Inicio de sesión</p>
+        </div>
+        <a href="index.html" class="btn btn-volver">Inicio</a>
+    </header>
+
+    <main class="contenedor">
+        <h2 class="titulo-pagina">Iniciar sesión</h2>
+
+        <div class="aviso">
+            Módulo asignado a Angel Isaac Aristega Sánchez (en desarrollo). Puedes usar el botón Ingresar para acceder al panel del sistema.
+        </div>
+
+        <form class="formulario" action="panel.html" method="get">
+            <label for="usuario">Correo institucional o cédula:</label>
+            <input type="text" id="usuario" name="usuario" placeholder="Ej. usuario@ug.edu.ec" required>
+
+            <label for="clave">Contraseña:</label>
+            <input type="password" id="clave" name="clave" required>
+
+            <div class="acciones">
+                <button type="submit" class="btn btn-crear">Ingresar</button>
+                <a href="index.html" class="btn btn-volver">Volver</a>
+            </div>
+        </form>
+    </main>
+
+    <footer>
+        Sistema de Biblioteca G01 - Universidad de Guayaquil
+    </footer>
+
+</body>
+
+</html>
