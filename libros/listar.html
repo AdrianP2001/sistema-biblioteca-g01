@@ -34,11 +34,91 @@
     </nav>
 
     <main class="contenedor">
-        <h2 class="titulo-pagina">Libros e Inventario</h2>
+        <h2 class="titulo-pagina">Administración de Libros e Inventario</h2>
 
-        <div class="aviso">
-            Módulo asignado a Dalia Sthefania Desiderio La Rosa (en desarrollo). Aquí se integrarán las páginas de libros, autores, editoriales, categorías y ejemplares físicos.
+        <div class="aviso" id="mensajeEstado">
+            Módulo de Administración de Libros Físicos e Inventario Bibliográfico: libros, autores, editoriales, categorías, ejemplares físicos y control de stock.
         </div>
+
+        <div class="barra-acciones">
+            <input type="text" id="buscarLibro" placeholder="Buscar por título, ISBN, autor, categoría o código...">
+            <a href="crear.html" class="btn btn-crear">Nuevo libro / ejemplar</a>
+        </div>
+
+        <h3>Resumen de libros y stock</h3>
+        <table class="tabla" id="tablaLibros">
+            <thead>
+                <tr>
+                    <th>ISBN</th>
+                    <th>Título</th>
+                    <th>Autor / Editorial</th>
+                    <th>Categoría</th>
+                    <th>Stock Total</th>
+                    <th>Stock Disponible</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>978-958-778-123-4</td>
+                    <td>Fundamentos de Ingeniería de Software</td>
+                    <td>Ian Sommerville / Pearson</td>
+                    <td>Ingeniería</td>
+                    <td>4</td>
+                    <td><strong>3</strong></td>
+                </tr>
+                <tr>
+                    <td>978-607-324-567-8</td>
+                    <td>Sistemas de Bases de Datos</td>
+                    <td>Ramez Elmasri / Pearson</td>
+                    <td>Bases de Datos</td>
+                    <td>3</td>
+                    <td><strong>1</strong></td>
+                </tr>
+            </tbody>
+        </table>
+
+        <h3>Ejemplares físicos y estado en estantería</h3>
+        <table class="tabla" id="tablaEjemplares">
+            <thead>
+                <tr>
+                    <th>Código Inventario</th>
+                    <th>Libro (ISBN)</th>
+                    <th>Ubicación (Pasillo / Estante)</th>
+                    <th>Estado Físico</th>
+                    <th>Cambiar Estado</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr data-codigo="EJ-001">
+                    <td>EJ-001</td>
+                    <td>Fundamentos de Ingeniería de Software (978-958-778-123-4)</td>
+                    <td>Pasillo A - Estante 02</td>
+                    <td><span class="estado estado-activo etiqueta-estado">Disponible</span></td>
+                    <td>
+                        <select class="selector-estado" aria-label="Estado de EJ-001">
+                            <option value="Disponible" selected>Disponible</option>
+                            <option value="Prestado">Prestado</option>
+                            <option value="En reparación">En reparación</option>
+                            <option value="Extraviado">Extraviado</option>
+                        </select>
+                    </td>
+                </tr>
+                <tr data-codigo="EJ-002">
+                    <td>EJ-002</td>
+                    <td>Sistemas de Bases de Datos (978-607-324-567-8)</td>
+                    <td>Pasillo B - Estante 05</td>
+                    <td><span class="estado estado-pendiente etiqueta-estado">En reparación</span></td>
+                    <td>
+                        <select class="selector-estado" aria-label="Estado de EJ-002">
+                            <option value="Disponible">Disponible</option>
+                            <option value="Prestado">Prestado</option>
+                            <option value="En reparación" selected>En reparación</option>
+                            <option value="Extraviado">Extraviado</option>
+                        </select>
+                    </td>
+                </tr>
+            </tbody>
+        </table>
 
         <p>
             <a href="../panel.html" class="btn btn-volver">Volver al panel</a>
@@ -49,6 +129,9 @@
         Sistema de Biblioteca G01 - Universidad de Guayaquil
     </footer>
 
+    <script src="js/libros.js"></script>
 </body>
+
+</html>
 
 </html>
