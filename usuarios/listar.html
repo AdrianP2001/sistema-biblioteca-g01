@@ -34,21 +34,93 @@
     </nav>
 
     <main class="contenedor">
-        <h2 class="titulo-pagina">Usuarios y Seguridad</h2>
+        <h2 class="titulo-pagina">Gestión de Usuarios y Seguridad</h2>
 
         <div class="aviso">
-            Módulo asignado a Angel Isaac Aristega Sánchez (en desarrollo). Aquí se integrarán las páginas de gestión de usuarios, roles, perfiles e historial de accesos.
+            Módulo de Control de Usuarios y Seguridad (en desarrollo): gestión de estudiantes, docentes, administrativos, roles, estados de lector e historial de accesos.
         </div>
 
-        <p>
-            <a href="../panel.html" class="btn btn-volver">Volver al panel</a>
-        </p>
+        <div class="barra-acciones">
+            <input type="text" id="buscarUsuario" placeholder="Buscar por cédula, nombre, correo o rol...">
+            <a href="crear.html" class="btn btn-crear">Nuevo usuario</a>
+        </div>
+
+        <table class="tabla" id="tablaUsuarios">
+            <thead>
+                <tr>
+                    <th>Cédula / Matrícula</th>
+                    <th>Nombre completo</th>
+                    <th>Correo institucional</th>
+                    <th>Tipo / Rol</th>
+                    <th>Estado del lector</th>
+                    <th>Acciones</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>0951234567</td>
+                    <td>Carlos Mendoza Vera</td>
+                    <td>carlos.mendoza@ug.edu.ec</td>
+                    <td>Estudiante</td>
+                    <td><span class="estado estado-activo">Activo</span></td>
+                    <td>
+                        <a href="crear.html" class="btn btn-editar">Editar</a>
+                        <a href="#historial" class="btn btn-volver">Historial</a>
+                    </td>
+                </tr>
+                <tr>
+                    <td>0918765432</td>
+                    <td>Lucía Paredes Ruiz</td>
+                    <td>lucia.paredes@ug.edu.ec</td>
+                    <td>Docente</td>
+                    <td><span class="estado estado-pendiente">Suspendido por mora</span></td>
+                    <td>
+                        <a href="crear.html" class="btn btn-editar">Editar</a>
+                        <a href="#historial" class="btn btn-volver">Historial</a>
+                    </td>
+                </tr>
+                <tr>
+                    <td>0924567890</td>
+                    <td>María José Torres</td>
+                    <td>mj.torres@ug.edu.ec</td>
+                    <td>Administrativo</td>
+                    <td><span class="estado estado-inactivo">Inactivo</span></td>
+                    <td>
+                        <a href="crear.html" class="btn btn-editar">Editar</a>
+                        <a href="#historial" class="btn btn-volver">Historial</a>
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+
+        <h3 id="historial">Historial de actividad (consulta asíncrona)</h3>
+        <div class="aviso" id="estadoHistorial">
+            Selecciona un usuario o haz clic en "Cargar historial" para simular la consulta AJAX del historial de accesos.
+        </div>
+        <button type="button" class="btn btn-crear" id="btnCargarHistorial">Cargar historial de ejemplo</button>
+
+        <table class="tabla" id="tablaHistorial">
+            <thead>
+                <tr>
+                    <th>Fecha y hora</th>
+                    <th>Usuario</th>
+                    <th>Evento</th>
+                    <th>Detalle</th>
+                </tr>
+            </thead>
+            <tbody id="cuerpoHistorial">
+                <tr>
+                    <td colspan="4">Sin datos cargados todavía.</td>
+                </tr>
+            </tbody>
+        </table>
     </main>
 
     <footer>
         Sistema de Biblioteca G01 - Universidad de Guayaquil
     </footer>
 
+    <script src="js/usuarios.js"></script>
 </body>
 
 </html>
