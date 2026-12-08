@@ -4,6 +4,11 @@ Proyecto integrador de la asignatura Desarrollo de Aplicaciones Web.
 
 Aplicación web para administrar el inventario de libros físicos, gestionar préstamos y devoluciones, consultar el catálogo bibliográfico y controlar el acceso y las sanciones de los usuarios de la biblioteca.
 
+## Publicación
+
+El sitio se encuentra publicado en GitHub Pages:
+https://adrianp2001.github.io/sistema-biblioteca-g01/
+
 ## Primer parcial
 
 - Diseño de todas las páginas con HTML y CSS.

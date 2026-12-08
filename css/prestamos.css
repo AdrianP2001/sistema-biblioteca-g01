@@ -30,7 +30,7 @@
 .dato-prestamo {
     background-color: #ffffff;
     border: 1px solid #d9dee5;
-    border-left: 4px solid #2c5282;
+    border-left: 4px solid #2d6a4f;
     border-radius: 6px;
     padding: 12px 14px;
 }
@@ -72,9 +72,9 @@
 }
 
 .estado-activo {
-    background-color: #ebf8ff;
-    color: #2b6cb0;
-    border-color: #bee3f8;
+    background-color: #e9f2ec;
+    color: #1b4332;
+    border-color: #b7d7c5;
 }
 
 .estado-por-vencer {
