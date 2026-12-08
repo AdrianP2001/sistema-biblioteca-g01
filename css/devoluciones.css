@@ -4,3 +4,115 @@
    Estilos propios del modulo. Los estilos comunes estan
    en estilos.css
    ========================================================== */
+
+.oculto {
+    display: none;
+}
+
+/* Submenu del modulo */
+.submenu {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 0 0 15px 0;
+}
+
+.submenu a {
+    padding: 6px 12px;
+    border: 1px solid #2d6a4f;
+    border-radius: 20px;
+    font-size: 13px;
+    text-decoration: none;
+}
+
+.submenu a:hover {
+    background-color: #e9f2ec;
+}
+
+/* Vista previa de la sancion en el formulario */
+.vista-previa {
+    margin-top: 15px;
+    padding: 10px 12px;
+    background-color: #e9f2ec;
+    border-left: 4px solid #2d6a4f;
+    border-radius: 5px;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.formulario textarea {
+    resize: vertical;
+    font-family: inherit;
+}
+
+/* Reportes: tarjetas resumen */
+.resumen {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+.resumen .dato {
+    flex: 1 1 150px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    padding: 12px;
+    background-color: #fafafa;
+    text-align: center;
+}
+
+.resumen .dato strong {
+    display: block;
+    font-size: 26px;
+    color: #1b4332;
+}
+
+.resumen .dato span {
+    font-size: 13px;
+    color: #555;
+}
+
+/* Reportes: graficos de barras con CSS */
+.grafico {
+    margin-bottom: 20px;
+}
+
+.barra {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 6px;
+}
+
+.barra-etiqueta {
+    flex: 0 0 210px;
+    font-size: 13px;
+}
+
+.barra-fondo {
+    flex: 1;
+    background-color: #e9f2ec;
+    border-radius: 4px;
+}
+
+.barra-valor {
+    background-color: #40916c;
+    color: white;
+    font-size: 12px;
+    font-weight: bold;
+    padding: 4px 8px;
+    border-radius: 4px;
+    text-align: right;
+    box-sizing: border-box;
+}
+
+.tabla small {
+    color: #666;
+}
+
+@media (max-width: 600px) {
+    .barra-etiqueta {
+        flex-basis: 110px;
+    }
+}
