@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Biblioteca G01 - Eliminar Préstamo</title>
+    <link rel="stylesheet" href="../css/estilos.css">
+    <link rel="stylesheet" href="../css/prestamos.css">
+</head>
+
+<body>
+
+    <header class="encabezado">
+        <div>
+            <h1>Sistema de Biblioteca</h1>
+            <p>Préstamos y Circulación</p>
+        </div>
+        <p>Usuario: Administrador</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="../panel.html">Panel</a></li>
+            <li><a href="../usuarios/listar.html">Usuarios</a></li>
+            <li><a href="../libros/listar.html">Libros</a></li>
+            <li><a href="../catalogo/buscar.html">Catálogo</a></li>
+            <li><a href="../reservas/listar.html">Reservas</a></li>
+            <li><a href="listar.html">Préstamos</a></li>
+            <li><a href="../devoluciones/listar.html">Devoluciones</a></li>
+            <li><a href="../reportes/panel.html">Reportes</a></li>
+            <li><a href="../index.html">Cerrar sesión</a></li>
+        </ul>
+    </nav>
+
+    <main class="contenedor">
+        <h2 class="titulo-pagina">Eliminar Préstamo</h2>
+
+        <div class="aviso">
+            ¿Deseas eliminar el registro de préstamo <strong>PR-001</strong>? Esta acción debe confirmarse antes de quitar el registro.
+        </div>
+
+        <table class="tabla">
+            <tr>
+                <th>ID Préstamo</th>
+                <td>PR-001</td>
+            </tr>
+            <tr>
+                <th>Usuario</th>
+                <td>Anthony Suárez</td>
+            </tr>
+            <tr>
+                <th>Ejemplar / Libro</th>
+                <td>Fundamentos de Ingeniería de Software (Ej. 02)</td>
+            </tr>
+            <tr>
+                <th>Fecha de préstamo</th>
+                <td>2026-12-01</td>
+            </tr>
+            <tr>
+                <th>Estado</th>
+                <td>Activo</td>
+            </tr>
+        </table>
+
+        <form class="formulario" action="listar.html" method="get">
+            <div class="acciones">
+                <button type="submit" class="btn btn-eliminar">Confirmar eliminación</button>
+                <a href="listar.html" class="btn btn-volver">Cancelar</a>
+            </div>
+        </form>
+    </main>
+
+    <footer>
+        Sistema de Biblioteca G01 - Universidad de Guayaquil
+    </footer>
+
+</body>
+
+</html>
