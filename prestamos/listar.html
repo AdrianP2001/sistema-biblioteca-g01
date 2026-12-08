@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Biblioteca G01 - Préstamos y Circulación</title>
+    <title>Biblioteca G01 - Listado de Préstamos</title>
     <link rel="stylesheet" href="../css/estilos.css">
     <link rel="stylesheet" href="../css/prestamos.css">
 </head>
@@ -26,7 +26,7 @@
             <li><a href="../libros/listar.html">Libros</a></li>
             <li><a href="../catalogo/buscar.html">Catálogo</a></li>
             <li><a href="../reservas/listar.html">Reservas</a></li>
-            <li><a href="../prestamos/listar.html">Préstamos</a></li>
+            <li><a href="listar.html">Préstamos</a></li>
             <li><a href="../devoluciones/listar.html">Devoluciones</a></li>
             <li><a href="../reportes/panel.html">Reportes</a></li>
             <li><a href="../index.html">Cerrar sesión</a></li>
@@ -34,15 +34,55 @@
     </nav>
 
     <main class="contenedor">
-        <h2 class="titulo-pagina">Préstamos y Circulación</h2>
-
-        <div class="aviso">
-            Módulo asignado a Anthony Orlando Suárez Méndez (en desarrollo). Aquí se integrarán las páginas de préstamos, renovaciones, comprobantes y reglas de préstamo.
-        </div>
+        <h2 class="titulo-pagina">Listado de Préstamos</h2>
 
         <p>
+            <a href="crear.html" class="btn btn-crear">Nuevo préstamo</a>
             <a href="../panel.html" class="btn btn-volver">Volver al panel</a>
         </p>
+
+        <table class="tabla">
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Usuario</th>
+                    <th>Ejemplar / Libro</th>
+                    <th>Tipo</th>
+                    <th>Fecha préstamo</th>
+                    <th>Fecha devolución</th>
+                    <th>Estado</th>
+                    <th>Acciones</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>PR-001</td>
+                    <td>Anthony Suárez</td>
+                    <td>Fundamentos de Ingeniería de Software (Ej. 02)</td>
+                    <td>A domicilio</td>
+                    <td>2026-12-01</td>
+                    <td>2026-12-08</td>
+                    <td>Activo</td>
+                    <td class="acciones">
+                        <a href="editar.html" class="btn btn-editar">Editar</a>
+                        <a href="eliminar.html" class="btn btn-eliminar">Eliminar</a>
+                    </td>
+                </tr>
+                <tr>
+                    <td>PR-002</td>
+                    <td>María Fernanda López</td>
+                    <td>Sistemas de Bases de Datos (Ej. 01)</td>
+                    <td>En sala</td>
+                    <td>2026-12-07</td>
+                    <td>2026-12-07</td>
+                    <td>Vence hoy</td>
+                    <td class="acciones">
+                        <a href="editar.html" class="btn btn-editar">Editar</a>
+                        <a href="eliminar.html" class="btn btn-eliminar">Eliminar</a>
+                    </td>
+                </tr>
+            </tbody>
+        </table>
     </main>
 
     <footer>
@@ -52,3 +92,4 @@
 </body>
 
 </html>
+
