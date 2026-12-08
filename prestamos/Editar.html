@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Biblioteca G01 - Listado de Préstamos</title>
+    <title>Biblioteca G01 - Editar Préstamo</title>
     <link rel="stylesheet" href="../css/estilos.css">
     <link rel="stylesheet" href="../css/prestamos.css">
 </head>
@@ -34,55 +34,46 @@
     </nav>
 
     <main class="contenedor">
-        <h2 class="titulo-pagina">Listado de Préstamos</h2>
+        <h2 class="titulo-pagina">Editar Préstamo (PR-001)</h2>
 
-        <p>
-            <a href="crear.html" class="btn btn-crear">Nuevo préstamo</a>
-            <a href="../panel.html" class="btn btn-volver">Volver al panel</a>
-        </p>
+        <form class="formulario" action="listar.html" method="get">
+            <label for="codigo_prestamo">Código de préstamo:</label>
+            <input type="text" id="codigo_prestamo" name="codigo_prestamo" value="PR-001" readonly>
 
-        <table class="tabla">
-            <thead>
-                <tr>
-                    <th>ID</th>
-                    <th>Usuario</th>
-                    <th>Ejemplar / Libro</th>
-                    <th>Tipo</th>
-                    <th>Fecha préstamo</th>
-                    <th>Fecha devolución</th>
-                    <th>Estado</th>
-                    <th>Acciones</th>
-                </tr>
-            </thead>
-            <tbody>
-                <tr>
-                    <td>PR-001</td>
-                    <td>Anthony Suárez</td>
-                    <td>Fundamentos de Ingeniería de Software (Ej. 02)</td>
-                    <td>A domicilio</td>
-                    <td>2026-12-01</td>
-                    <td>2026-12-08</td>
-                    <td>Activo</td>
-                    <td class="acciones">
-                        <a href="editar.html" class="btn btn-editar">Editar</a>
-                        <a href="eliminar.html" class="btn btn-eliminar">Eliminar</a>
-                    </td>
-                </tr>
-                <tr>
-                    <td>PR-002</td>
-                    <td>María Fernanda López</td>
-                    <td>Sistemas de Bases de Datos (Ej. 01)</td>
-                    <td>En sala</td>
-                    <td>2026-12-07</td>
-                    <td>2026-12-07</td>
-                    <td>Vence hoy</td>
-                    <td class="acciones">
-                        <a href="editar.html" class="btn btn-editar">Editar</a>
-                        <a href="eliminar.html" class="btn btn-eliminar">Eliminar</a>
-                    </td>
-                </tr>
-            </tbody>
-        </table>
+            <label for="usuario">Usuario:</label>
+            <input type="text" id="usuario" name="usuario" value="Anthony Suárez" required>
+
+            <label for="ejemplar">Ejemplar / Libro:</label>
+            <input type="text" id="ejemplar" name="ejemplar" value="Fundamentos de Ingeniería de Software (Ej. 02)" required>
+
+            <div class="fila-campos">
+                <div>
+                    <label for="tipo_prestamo">Tipo de préstamo:</label>
+                    <select id="tipo_prestamo" name="tipo_prestamo" required>
+                        <option value="domicilio" selected>A domicilio</option>
+                        <option value="sala">En sala</option>
+                    </select>
+                </div>
+
+                <div>
+                    <label for="estado">Estado del préstamo:</label>
+                    <select id="estado" name="estado" required>
+                        <option value="activo" selected>Activo</option>
+                        <option value="renovado">Renovado</option>
+                        <option value="vencido">Vencido</option>
+                        <option value="devuelto">Devuelto</option>
+                    </select>
+                </div>
+            </div>
+
+            <label for="fecha_devolucion">Nueva fecha de devolución (renovación):</label>
+            <input type="date" id="fecha_devolucion" name="fecha_devolucion" value="2026-12-15" required>
+
+            <div class="acciones">
+                <button type="submit" class="btn btn-editar">Actualizar préstamo</button>
+                <a href="listar.html" class="btn btn-volver">Volver al listado</a>
+            </div>
+        </form>
     </main>
 
     <footer>
