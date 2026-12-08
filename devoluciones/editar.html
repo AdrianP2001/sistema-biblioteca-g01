@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Biblioteca G01 - Editar devolución</title>
+    <link rel="stylesheet" href="../css/estilos.css">
+    <link rel="stylesheet" href="../css/devoluciones.css">
+</head>
+
+<body>
+
+    <header class="encabezado">
+        <div>
+            <h1>Sistema de Biblioteca</h1>
+            <p>Devoluciones y Morosidad</p>
+        </div>
+        <p>Usuario: Administrador</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="../panel.html">Panel</a></li>
+            <li><a href="../usuarios/listar.html">Usuarios</a></li>
+            <li><a href="../libros/listar.html">Libros</a></li>
+            <li><a href="../catalogo/buscar.html">Catálogo</a></li>
+            <li><a href="../reservas/listar.html">Reservas</a></li>
+            <li><a href="../prestamos/listar.html">Préstamos</a></li>
+            <li><a href="../devoluciones/listar.html">Devoluciones</a></li>
+            <li><a href="../reportes/panel.html">Reportes</a></li>
+            <li><a href="../index.html">Cerrar sesión</a></li>
+        </ul>
+    </nav>
+
+    <main class="contenedor">
+        <h2 class="titulo-pagina">Editar devolución</h2>
+        <p class="submenu">
+            <a href="listar.html">Devoluciones</a>
+            <a href="crear.html">Registrar devolución</a>
+            <a href="sanciones.html">Sanciones y multas</a>
+            <a href="incidencias.html">Incidencias</a>
+            <a href="notificaciones.html">Avisos de vencimiento</a>
+            <a href="../reportes/panel.html">Reportes</a>
+        </p>
+
+        <div class="confirmacion oculto" id="mensajeValidacion"></div>
+
+        <form class="formulario" id="formDevolucion" data-modo="editar">
+            <label for="prestamo">Préstamo a devolver:</label>
+            <select id="prestamo" name="prestamo"></select>
+
+            <label for="fechaDevolucion">Fecha de devolución:</label>
+            <input type="date" id="fechaDevolucion" name="fechaDevolucion" required>
+
+            <label for="estadoFisico">Estado físico del ejemplar:</label>
+            <select id="estadoFisico" name="estadoFisico"></select>
+
+            <label for="observaciones">Observaciones de la inspección:</label>
+            <textarea id="observaciones" name="observaciones" rows="3" placeholder="Describe el daño, las páginas faltantes o la pérdida (obligatorio si no está en buen estado)"></textarea>
+
+            <div class="vista-previa" id="vistaPrevia"></div>
+
+            <div class="acciones">
+                <button type="submit" class="btn btn-crear">Guardar cambios</button>
+                <a href="listar.html" class="btn btn-volver">Cancelar</a>
+            </div>
+        </form>
+    </main>
+
+    <footer>
+        Sistema de Biblioteca G01 - Universidad de Guayaquil
+    </footer>
+
+    <script src="js/datos.js"></script>
+    <script src="js/devoluciones.js"></script>
+</body>
+
+</html>

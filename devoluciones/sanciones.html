@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Biblioteca G01 - Sanciones y multas</title>
+    <link rel="stylesheet" href="../css/estilos.css">
+    <link rel="stylesheet" href="../css/devoluciones.css">
+</head>
+
+<body>
+
+    <header class="encabezado">
+        <div>
+            <h1>Sistema de Biblioteca</h1>
+            <p>Devoluciones y Morosidad</p>
+        </div>
+        <p>Usuario: Administrador</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="../panel.html">Panel</a></li>
+            <li><a href="../usuarios/listar.html">Usuarios</a></li>
+            <li><a href="../libros/listar.html">Libros</a></li>
+            <li><a href="../catalogo/buscar.html">Catálogo</a></li>
+            <li><a href="../reservas/listar.html">Reservas</a></li>
+            <li><a href="../prestamos/listar.html">Préstamos</a></li>
+            <li><a href="../devoluciones/listar.html">Devoluciones</a></li>
+            <li><a href="../reportes/panel.html">Reportes</a></li>
+            <li><a href="../index.html">Cerrar sesión</a></li>
+        </ul>
+    </nav>
+
+    <main class="contenedor">
+        <h2 class="titulo-pagina">Sanciones y multas</h2>
+        <p class="submenu">
+            <a href="listar.html">Devoluciones</a>
+            <a href="crear.html">Registrar devolución</a>
+            <a href="sanciones.html">Sanciones y multas</a>
+            <a href="incidencias.html">Incidencias</a>
+            <a href="notificaciones.html">Avisos de vencimiento</a>
+            <a href="../reportes/panel.html">Reportes</a>
+        </p>
+
+        <div class="aviso" id="resumenSanciones"></div>
+        <div class="barra-acciones">
+            <input type="text" id="buscarSancion" placeholder="Buscar por usuario, tipo o estado...">
+        </div>
+        <table class="tabla" id="tablaSanciones">
+            <thead>
+                <tr><th>N.</th><th>Usuario</th><th>Tipo</th><th>Motivo</th><th>Monto</th><th>Suspensión</th><th>Estado</th><th>Acciones</th></tr>
+            </thead>
+            <tbody></tbody>
+        </table>
+        <p><a href="listar.html" class="btn btn-volver">Volver a devoluciones</a></p>
+    </main>
+
+    <footer>
+        Sistema de Biblioteca G01 - Universidad de Guayaquil
+    </footer>
+
+    <script src="js/datos.js"></script>
+    <script src="js/devoluciones.js"></script>
+</body>
+
+</html>
