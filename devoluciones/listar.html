@@ -35,20 +35,51 @@
 
     <main class="contenedor">
         <h2 class="titulo-pagina">Devoluciones y Morosidad</h2>
+        <p class="submenu">
+            <a href="listar.html">Devoluciones</a>
+            <a href="crear.html">Registrar devolución</a>
+            <a href="sanciones.html">Sanciones y multas</a>
+            <a href="incidencias.html">Incidencias</a>
+            <a href="notificaciones.html">Avisos de vencimiento</a>
+            <a href="../reportes/panel.html">Reportes</a>
+        </p>
 
-        <div class="aviso">
-            Módulo asignado a Emanuel Ernesto Velasco Procel (en desarrollo). Aquí se integrarán las páginas de recepción de devoluciones, sanciones, multas e incidencias.
+        <div class="aviso" id="mensajeEstado">
+            Recepción de libros físicos: al registrar una devolución el ejemplar vuelve al inventario y se calculan las sanciones.
         </div>
 
-        <p>
-            <a href="../panel.html" class="btn btn-volver">Volver al panel</a>
-        </p>
+        <h3>Préstamos pendientes de devolución</h3>
+        <div class="barra-acciones">
+            <input type="text" id="buscarPendiente" placeholder="Buscar por usuario, libro o código...">
+        </div>
+        <table class="tabla" id="tablaPendientes">
+            <thead>
+                <tr><th>Préstamo</th><th>Usuario</th><th>Libro (ejemplar)</th><th>Fecha límite</th><th>Situación</th><th>Acciones</th></tr>
+            </thead>
+            <tbody></tbody>
+        </table>
+
+        <h3>Devoluciones registradas</h3>
+        <div class="barra-acciones">
+            <input type="text" id="buscarDevolucion" placeholder="Buscar devolución...">
+            <a href="crear.html" class="btn btn-crear">Registrar devolución</a>
+        </div>
+        <table class="tabla" id="tablaDevoluciones">
+            <thead>
+                <tr><th>N.</th><th>Usuario</th><th>Libro</th><th>Fecha límite</th><th>Fecha devolución</th><th>Días retraso</th><th>Estado físico</th><th>Sanción</th><th>Acciones</th></tr>
+            </thead>
+            <tbody></tbody>
+        </table>
+
+        <p><a href="../panel.html" class="btn btn-volver">Volver al panel</a></p>
     </main>
 
     <footer>
         Sistema de Biblioteca G01 - Universidad de Guayaquil
     </footer>
 
+    <script src="js/datos.js"></script>
+    <script src="js/devoluciones.js"></script>
 </body>
 
 </html>
