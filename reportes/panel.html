@@ -36,19 +36,55 @@
     <main class="contenedor">
         <h2 class="titulo-pagina">Reportes Estadísticos</h2>
 
-        <div class="aviso">
-            Módulo asignado a Emanuel Ernesto Velasco Procel (en desarrollo). Aquí se integrarán los reportes de libros más solicitados, préstamos mensuales y usuarios en mora.
+        <div class="aviso" id="estadoReportes">Cargando informes...</div>
+
+        <div class="barra-acciones">
+            <label for="rangoMeses">Período:
+                <select id="rangoMeses">
+                    <option value="3">Últimos 3 meses</option>
+                    <option value="6" selected>Últimos 6 meses</option>
+                    <option value="12">Últimos 12 meses</option>
+                </select>
+            </label>
+            <button type="button" class="btn btn-crear" id="btnActualizar">Actualizar y guardar informe</button>
         </div>
 
-        <p>
-            <a href="../panel.html" class="btn btn-volver">Volver al panel</a>
-        </p>
+        <div class="resumen">
+            <div class="dato"><strong id="cResumenActivos">-</strong><span>Préstamos activos</span></div>
+            <div class="dato"><strong id="cResumenVencidos">-</strong><span>Préstamos vencidos</span></div>
+            <div class="dato"><strong id="cResumenDevoluciones">-</strong><span>Devoluciones del mes</span></div>
+            <div class="dato"><strong id="cResumenMultas">-</strong><span>Multas pendientes</span></div>
+        </div>
+
+        <h3>Libros más solicitados</h3>
+        <div class="grafico" id="graficoLibros"></div>
+
+        <h3>Préstamos por mes</h3>
+        <div class="grafico" id="graficoMensual"></div>
+
+        <h3>Usuarios en mora</h3>
+        <table class="tabla" id="tablaMora">
+            <thead>
+                <tr><th>Identificación</th><th>Usuario</th><th>Préstamos vencidos</th><th>Mayor retraso</th><th>Multa estimada</th><th>Multas pendientes</th></tr>
+            </thead>
+            <tbody></tbody>
+        </table>
+
+        <h3>Últimos informes generados</h3>
+        <table class="tabla" id="tablaHistorial">
+            <thead><tr><th>Fecha</th><th>Informe</th><th>Período</th></tr></thead>
+            <tbody></tbody>
+        </table>
+
+        <p><a href="../panel.html" class="btn btn-volver">Volver al panel</a></p>
     </main>
 
     <footer>
         Sistema de Biblioteca G01 - Universidad de Guayaquil
     </footer>
 
+    <script src="../devoluciones/js/datos.js"></script>
+    <script src="js/reportes.js"></script>
 </body>
 
 </html>
